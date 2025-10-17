@@ -1,0 +1,26 @@
+# Core dependencies
+colorama>=0.4.4
+
+# API Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Dependency injection
+punq>=0.6.2
+
+# Database
+sqlalchemy>=2.0.0
+alembic>=1.12.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Development
+black>=23.0.0
+isort>=5.12.0
+flake8>=6.0.0
